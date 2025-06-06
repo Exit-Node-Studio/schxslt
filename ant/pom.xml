@@ -10,16 +10,16 @@
 
   <name>SchXslt Ant</name>
   <description>Ant task for Schematron validation with SchXslt</description>
-  <url>https://github.com/schxslt/schxslt-ant</url>
+  <url>https://codeberg.org/schxslt/schxslt-ant</url>
 
   <scm>
-    <url>https://github.com/schxslt/schxslt-ant</url>
-    <connection>scm:git:https://github.com/schxslt/schxslt-ant.git</connection>
+    <url>https://codeberg.org/schxslt/schxslt-ant</url>
+    <connection>scm:git:https://codeberg.org/schxslt/schxslt-ant.git</connection>
   </scm>
 
   <issueManagement>
-    <url>https://github.com/schxslt/schxslt-ant/issues</url>
-    <system>GitHub Issues</system>
+    <url>https://codeberg.org/schxslt/schxslt-ant/issues</url>
+    <system>Codeberg Issues</system>
   </issueManagement>
 
   <distributionManagement>

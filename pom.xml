@@ -37,8 +37,8 @@
   </developers>
 
   <scm>
-    <url>https://github.com/schxslt/schxslt</url>
-    <connection>scm:git:https://github.com/schxslt/schxslt.git</connection>
+    <url>https://codeberg.org/schxslt/schxslt</url>
+    <connection>scm:git:https://codeberg.org/schxslt/schxslt.git</connection>
   </scm>
 
   <modules>
@@ -50,8 +50,8 @@
   </modules>
 
   <issueManagement>
-    <url>https://github.com/schxslt/schxslt/issues</url>
-    <system>GitHub Issues</system>
+    <url>https://codeberg.org/schxslt/schxslt/issues</url>
+    <system>Codeberg Issues</system>
   </issueManagement>
 
   <properties>

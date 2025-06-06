@@ -13,15 +13,15 @@ Limitations
 --
 
 As of date SchXslt does not properly implement the scoping rules of pattern (see
-[#135](https://github.com/schxslt/schxslt/issues/135)) and phase variables (see
-[#136](https://github.com/schxslt/schxslt/issues/136)).
+[#135](https://codeberg.org/schxslt/schxslt/issues/135)) and phase variables (see
+[#136](https://codeberg.org/schxslt/schxslt/issues/136)).
 
 Schema, pattern, and phase variables are all implemented as global XSLT variables. As a consequence the name of a
 schema, pattern, or phase variable must be unique in the entire schema.
 
 Due to the constrains of XSLT 1.0 and the way rules are implemented it is not possible to use a variable inside a rule
 context expression of a Schematron using the XSLT 1.0 query binding (see
-[#138](https://github.com/schxslt/schxslt/issues/138)).
+[#138](https://codeberg.org/schxslt/schxslt/issues/138)).
 
 When an external construct is incorporated with ```sch:include``` or ```sch:extends``` by its ```@xml:id``` attribute,
 the namespace bindings of the include target document are not preserved (#343 #344).
@@ -76,7 +76,7 @@ Installing SchXslt
 Depending on your environment there are several ways to install SchXslt.
 
 * Starting with version 1.5 every release on [this repository's release
-  page](https://github.com/schxslt/schxslt/releases) provides a ZIP file with just the XSLT stylesheets. This page also
+  page](https://codeberg.org/schxslt/schxslt/releases) provides a ZIP file with just the XSLT stylesheets. This page also
   provides a ZIP file with the XSLT stylesheets and two [XProc 1.0](https://w3.org/tr/xproc) steps. Just download and
   unzip.
 
@@ -84,7 +84,7 @@ Depending on your environment there are several ways to install SchXslt.
   with Maven or the Java dependency management tool of your choice.
 
 * If you use [BaseX](https://basex.org) or [eXist](https://exist-db.org) you can download installable XQuery modulesq
-  from [this repository's release page](https://github.com/schxslt/schxslt/releases) as well.
+  from [this repository's release page](https://codeberg.org/schxslt/schxslt/releases) as well.
 
 Building SchXslt
 --
@@ -93,7 +93,7 @@ SchXslt uses the [Maven](https://maven.apache.org) build tool to create installa
 yourself clone this repository, install [Maven](https://maven.apache.org) and run it with the ```package``` phase.
 
 ```
-dmaus@carbon ~ % git clone --recursive https://github.com/schxslt/schxslt.git
+dmaus@carbon ~ % git clone --recursive https://codeberg.org/schxslt/schxslt.git
 Cloning into 'schxslt'...
 remote: Enumerating objects: 450, done.
 remote: Counting objects: 100% (450/450), done.
@@ -122,7 +122,7 @@ Using SchXslt
 ### XSLT Stylesheets
 
 The simplest way to use SchXslt is to download the ZIP file with just the stylesheets from the
-[releases](https://github.com/schxslt/schxslt/releases) page. To validate documents with your Schematron you first
+[releases](https://codeberg.org/schxslt/schxslt/releases) page. To validate documents with your Schematron you first
 transform it with the ```pipeline-for-svrl.xsl``` stylesheet. This creates the XSL transformation that creates a
 validation report when applied to a document.
 
@@ -140,7 +140,7 @@ To use SchXslt in your Java application define the following Maven dependency:
 
 Where {VERSION} is replaced with the current SchXslt version.
 
-Also take a look at [SchXslt Java](https://github.com/schxslt/schxslt-java), a set of Java classes for Schematron
+Also take a look at [SchXslt Java](https://codeberg.org/schxslt/schxslt-java), a set of Java classes for Schematron
 validation with SchXslt.
 
 ### XQuery
