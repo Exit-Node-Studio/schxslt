@@ -1,3 +1,8 @@
+> [!NOTE]
+> This software is in maintenance mode and receives bug fixes
+only. See if you can update to
+[SchXslt2](https://codeberg.org/schxslt/schxslt2).
+
 SchXslt \[ʃˈɛksl̩t\] – An XSLT-based Schematron processor
 ==
 
@@ -8,11 +13,6 @@ license.
 
 SchXslt is a Schematron processor implemented entirely in XSLT. It transforms a Schematron schema document into an XSLT
 stylesheet that you apply to the document(s) to be validated.
-
-> [!NOTE]
-> This software is in maintenance mode and receives bug fixes
-only. See if you can update to
-[SchXslt2](https://codeberg.org/schxslt/schxslt2).
 
 Limitations
 --
